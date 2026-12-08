@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-07T06:57:33.591123+00:00",
+  "approved_dir": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/dataset/generated/approved",
+  "counts": {
+    "total_found": 117,
+    "approved": 117,
+    "rejected": 0,
+    "pending": 0,
+    "regenerate": 0,
+    "invalid": 0,
+    "duplicates": 0,
+    "parse_errors": 0,
+    "excluded": 0,
+    "eligible": 117
+  },
+  "consistency": {
+    "messages_match_turns": 117,
+    "messages_differ_from_turns": 0
+  },
+  "distributions": {
+    "topic": {
+      "AI Agents": 12,
+      "AI Security": 1,
+      "Behavioral": 9,
+      "Deep Learning": 5,
+      "Evaluation": 10,
+      "Fine-Tuning": 8,
+      "Inference": 8,
+      "LLM Fundamentals": 6,
+      "LLMOps": 7,
+      "MLOps": 3,
+      "Machine Learning": 7,
+      "Python": 7,
+      "RAG": 12,
+      "System Design": 12,
+      "Vector Databases": 10
+    },
+    "level": {
+      "junior": 31,
+      "mid": 43,
+      "senior": 43
+    },
+    "question_type": {
+      "behavioral": 6,
+      "conceptual": 30,
+      "multi_turn": 14,
+      "opening": 4,
+      "practical": 27,
+      "system_design": 11,
+      "troubleshooting": 25
+    },
+    "candidate_quality": {
+      "excellent": 19,
+      "good": 25,
+      "partial": 28,
+      "strong": 30,
+      "weak": 15
+    },
+    "turns": {
+      "1": 94,
+      "2": 19,
+      "3": 4
+    }
+  },
+  "invalid_examples": [],
+  "duplicates": [],
+  "parse_errors": []
+}

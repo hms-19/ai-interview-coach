@@ -1,0 +1,250 @@
+{
+  "run_id": "20261208_040537",
+  "status": "completed",
+  "dry_run": false,
+  "backend": "mlx",
+  "hardware": {
+    "platform": "macOS-15.7.7-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.14",
+    "torch": "2.14.1",
+    "mps_available": true,
+    "cuda_available": false,
+    "mlx": "0.32.4",
+    "mlx_lm": "0.32.2"
+  },
+  "model": {
+    "name": "Qwen/Qwen2.5-3B-Instruct",
+    "quantized_name": null,
+    "source": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": null,
+    "max_sequence_length": 2048,
+    "load_in_4bit": false,
+    "load_in_4bit_applied": false,
+    "precision": "unquantized",
+    "quantization": null
+  },
+  "dataset": {
+    "data_dir": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/data",
+    "train_examples": 93,
+    "validation_examples": 11,
+    "test_examples": 13
+  },
+  "data_counts": {
+    "train.jsonl": 93,
+    "valid.jsonl": 11,
+    "test.jsonl": 13
+  },
+  "training": {
+    "requested_epochs": 2,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "estimated_steps_per_epoch": 93,
+    "requested_iterations": 186,
+    "actual_iterations": 186,
+    "optimizer_updates": 46,
+    "optimizer_updates_estimated": 46,
+    "partial_accumulation_iterations": 2,
+    "effective_batch_size": 4,
+    "learning_rate": 0.0002,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "optimizer": "adamw",
+    "random_seed": 42,
+    "max_iters": null,
+    "steps_per_report": 10,
+    "steps_per_eval": 50,
+    "save_every": 50,
+    "grad_checkpoint": true,
+    "actual_from_adapter_config": {
+      "iters": 186,
+      "batch_size": 1,
+      "gradient_accumulation_steps": 4,
+      "num_layers": 16,
+      "mask_prompt": true
+    }
+  },
+  "lora": {
+    "rank": 16,
+    "alpha": 16,
+    "dropout": 0.05,
+    "num_layers": 16,
+    "mlx_scale": 16.0,
+    "config_path": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/configs/20261208_040537_mlx_lora.yaml",
+    "reported_rank": 16,
+    "actual_from_adapter_config": {
+      "rank": 16,
+      "scale": 16.0,
+      "dropout": 0.05
+    }
+  },
+  "metrics": {
+    "training_loss": [
+      {
+        "iteration": 10,
+        "loss": 2.517
+      },
+      {
+        "iteration": 20,
+        "loss": 2.196
+      },
+      {
+        "iteration": 30,
+        "loss": 2.288
+      },
+      {
+        "iteration": 40,
+        "loss": 2.223
+      },
+      {
+        "iteration": 50,
+        "loss": 2.407
+      },
+      {
+        "iteration": 60,
+        "loss": 2.576
+      },
+      {
+        "iteration": 70,
+        "loss": 2.413
+      },
+      {
+        "iteration": 80,
+        "loss": 2.311
+      },
+      {
+        "iteration": 90,
+        "loss": 2.448
+      },
+      {
+        "iteration": 100,
+        "loss": 1.776
+      },
+      {
+        "iteration": 110,
+        "loss": 1.318
+      },
+      {
+        "iteration": 120,
+        "loss": 1.399
+      },
+      {
+        "iteration": 130,
+        "loss": 1.328
+      },
+      {
+        "iteration": 140,
+        "loss": 1.211
+      },
+      {
+        "iteration": 150,
+        "loss": 1.402
+      },
+      {
+        "iteration": 160,
+        "loss": 1.486
+      },
+      {
+        "iteration": 170,
+        "loss": 1.482
+      },
+      {
+        "iteration": 180,
+        "loss": 1.776
+      },
+      {
+        "iteration": 186,
+        "loss": 1.83
+      }
+    ],
+    "validation_loss": [
+      {
+        "iteration": 1,
+        "loss": 2.81
+      },
+      {
+        "iteration": 50,
+        "loss": 2.251
+      },
+      {
+        "iteration": 100,
+        "loss": 2.434
+      },
+      {
+        "iteration": 150,
+        "loss": 2.579
+      },
+      {
+        "iteration": 186,
+        "loss": 2.784
+      }
+    ],
+    "final_training_loss": 1.83,
+    "final_validation_loss": 2.784
+  },
+  "artifacts": {
+    "adapter_path": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/adapters/20261208_040537",
+    "checkpoints": [
+      "0000050_adapters.safetensors",
+      "0000100_adapters.safetensors",
+      "0000150_adapters.safetensors",
+      "adapters.safetensors"
+    ],
+    "lora_config_path": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/configs/20261208_040537_mlx_lora.yaml",
+    "report_path": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/reports/training_run_20261208_040537.json"
+  },
+  "estimated_iters": 186,
+  "command": [
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/.venv/bin/python",
+    "-m",
+    "mlx_lm",
+    "lora",
+    "--model",
+    "Qwen/Qwen2.5-3B-Instruct",
+    "--train",
+    "--data",
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/data",
+    "--fine-tune-type",
+    "lora",
+    "--config",
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/configs/20261208_040537_mlx_lora.yaml",
+    "--optimizer",
+    "adamw",
+    "--mask-prompt",
+    "--num-layers",
+    "16",
+    "--batch-size",
+    "1",
+    "--iters",
+    "186",
+    "--learning-rate",
+    "0.0002",
+    "--grad-accumulation-steps",
+    "4",
+    "--max-seq-length",
+    "2048",
+    "--adapter-path",
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/adapters/20261208_040537",
+    "--steps-per-report",
+    "10",
+    "--steps-per-eval",
+    "50",
+    "--save-every",
+    "50",
+    "--seed",
+    "42",
+    "--grad-checkpoint"
+  ],
+  "notes": [
+    "Assistant-only loss masking enabled via --mask-prompt.",
+    "MLX backend selected for Apple Silicon; Unsloth/CUDA is not used.",
+    "--iters counts training iterations (batches), not optimizer updates.",
+    "Gradient accumulation only changes optimizer update frequency; MLX-LM discards any trailing partial accumulation group.",
+    "MLX-LM always writes the final adapters.safetensors after the loop, even when --iters is not divisible by --save-every.",
+    "warmup_ratio is recorded but not applied: the MLX-LM CLI path used here has no warmup flag and no lr_schedule is generated.",
+    "Training started by explicit user command."
+  ],
+  "started_at": "2026-12-08T04:05:37.478052+00:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-08T04:18:38.140341+00:00"
+}

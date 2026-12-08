@@ -1,0 +1,53 @@
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null
+  # Optional pre-quantized MLX repo, e.g. mlx-community/Qwen2.5-3B-Instruct-4bit.
+  # MLX-LM has no runtime `load_in_4bit` flag; the repo determines precision.
+  quantized_name: null
+  max_sequence_length: 2048
+  load_in_4bit: false
+
+training:
+  backend: auto
+  method: lora
+  optimizer: adamw
+  epochs: 2
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0002
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  random_seed: 42
+  max_iters: null
+  steps_per_report: 10
+  steps_per_eval: 50
+  save_every: 50
+  grad_checkpoint: true
+
+lora:
+  rank: 16
+  alpha: 16
+  dropout: 0.05
+  num_layers: 16
+
+dataset:
+  approved_dir: dataset/generated/approved
+  require_human_approval: true
+  min_score: 1
+  max_score: 10
+  output_dir: training/data
+
+split:
+  train_ratio: 0.8
+  validation_ratio: 0.1
+  test_ratio: 0.1
+  random_seed: 42
+
+evaluation:
+  enabled: true
+  compare_with_base_model: true
+
+output:
+  directory: training/outputs
+  save_adapter: true
+  save_checkpoints: true

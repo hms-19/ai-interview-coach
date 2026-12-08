@@ -1,0 +1,66 @@
+project:
+  target_examples: 300
+
+scope:
+  role: AI Engineer
+
+generation:
+  chunk_size: 10
+  max_retries: 3
+  reference_examples_per_chunk: 5
+  random_seed: 42
+  temperature: 0.8
+  max_tokens: 32000
+
+anthropic:
+  model: ""
+
+levels:
+  junior: 90
+  mid: 120
+  senior: 90
+
+topics:
+  Python: 20
+  Machine Learning: 25
+  Deep Learning: 15
+  LLM Fundamentals: 25
+  RAG: 30
+  Vector Databases: 20
+  AI Agents: 25
+  Fine-Tuning: 20
+  Evaluation: 20
+  Inference: 15
+  LLMOps: 15
+  MLOps: 10
+  AI Security: 10
+  System Design: 30
+  Behavioral: 20
+
+question_types:
+  conceptual: 60
+  practical: 80
+  troubleshooting: 50
+  system_design: 40
+  behavioral: 20
+  multi_turn: 40
+  opening: 10
+
+candidate_quality:
+  weak: 45
+  partial: 60
+  good: 75
+  strong: 75
+  excellent: 45
+
+review:
+  minimum_score: 8
+  temperature: 0.2
+
+limits:
+  max_examples_per_run: 30
+  max_chunks_per_run: 3
+  max_reviews_per_run: 30
+
+duplicate:
+  similarity_threshold: 0.85

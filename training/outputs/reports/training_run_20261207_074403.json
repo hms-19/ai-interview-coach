@@ -1,0 +1,92 @@
+{
+  "run_id": "20261207_074403",
+  "dry_run": true,
+  "backend": "mlx",
+  "hardware": {
+    "platform": "macOS-15.7.7-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.14",
+    "torch": "2.14.1",
+    "mps_available": true,
+    "cuda_available": false,
+    "mlx": "0.32.4",
+    "mlx_lm": "0.32.2"
+  },
+  "model": {
+    "name": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": null,
+    "max_sequence_length": 2048,
+    "load_in_4bit": true
+  },
+  "training": {
+    "backend": "auto",
+    "method": "lora",
+    "epochs": 2,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0002,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "random_seed": 42,
+    "max_iters": null
+  },
+  "lora": {
+    "rank": 16,
+    "alpha": 16,
+    "dropout": 0.05,
+    "num_layers": 16
+  },
+  "data_dir": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/data",
+  "data_counts": {
+    "train.jsonl": 93,
+    "valid.jsonl": 11,
+    "test.jsonl": 13
+  },
+  "estimated_iters": 48,
+  "adapter_path": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/adapters/20261207_074403",
+  "report_path": "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/reports/training_run_20261207_074403.json",
+  "command": [
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/.venv/bin/python",
+    "-m",
+    "mlx_lm",
+    "lora",
+    "--model",
+    "Qwen/Qwen2.5-3B-Instruct",
+    "--train",
+    "--data",
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/data",
+    "--fine-tune-type",
+    "lora",
+    "--optimizer",
+    "adamw",
+    "--mask-prompt",
+    "--num-layers",
+    "16",
+    "--batch-size",
+    "1",
+    "--iters",
+    "48",
+    "--learning-rate",
+    "0.0002",
+    "--grad-accumulation-steps",
+    "4",
+    "--max-seq-length",
+    "2048",
+    "--adapter-path",
+    "/Users/htetmyatsoe/Documents/learning/ai-interview-coach/training/outputs/adapters/20261207_074403",
+    "--steps-per-report",
+    "10",
+    "--steps-per-eval",
+    "50",
+    "--save-every",
+    "50",
+    "--seed",
+    "42",
+    "--grad-checkpoint"
+  ],
+  "notes": [
+    "Assistant-only loss masking enabled via --mask-prompt.",
+    "MLX backend selected for Apple Silicon; Unsloth/CUDA is not used.",
+    "No training job started during --dry-run."
+  ]
+}

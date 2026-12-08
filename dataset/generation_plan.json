@@ -1,0 +1,2889 @@
+{
+  "config_fingerprint": "25b6cee684eba40b",
+  "role": "AI Engineer",
+  "target_examples": 300,
+  "chunk_size": 10,
+  "random_seed": 42,
+  "chunks": [
+    {
+      "chunk_id": "chunk_0001",
+      "index": 1,
+      "slots": [
+        {
+          "index": 1,
+          "topic": "Vector Databases",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 2,
+          "topic": "LLMOps",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 3,
+          "topic": "Deep Learning",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 3,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 4,
+          "topic": "Vector Databases",
+          "level": "junior",
+          "question_type": "opening",
+          "difficulty": 3,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 5,
+          "topic": "Evaluation",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 6,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 7,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 7,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 8,
+          "topic": "Vector Databases",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 9,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 10,
+          "topic": "Python",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 8,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0002",
+      "index": 2,
+      "slots": [
+        {
+          "index": 11,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 12,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 13,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 14,
+          "topic": "LLM Fundamentals",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 15,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 16,
+          "topic": "Evaluation",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 8,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 17,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "opening",
+          "difficulty": 8,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 18,
+          "topic": "Vector Databases",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 19,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 20,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0003",
+      "index": 3,
+      "slots": [
+        {
+          "index": 21,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "opening",
+          "difficulty": 8,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 22,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 23,
+          "topic": "Behavioral",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 8,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 24,
+          "topic": "Evaluation",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 25,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 26,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 27,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 28,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 29,
+          "topic": "AI Agents",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 30,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0004",
+      "index": 4,
+      "slots": [
+        {
+          "index": 31,
+          "topic": "Behavioral",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 32,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 33,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 34,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 35,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 36,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 37,
+          "topic": "Inference",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 38,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 39,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 5,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 40,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 3,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0005",
+      "index": 5,
+      "slots": [
+        {
+          "index": 41,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 9,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 42,
+          "topic": "Behavioral",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 43,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 44,
+          "topic": "RAG",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 2,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 45,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 8,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 46,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 47,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 48,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 49,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 50,
+          "topic": "Deep Learning",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0006",
+      "index": 6,
+      "slots": [
+        {
+          "index": 51,
+          "topic": "AI Security",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 52,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "behavioral",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 53,
+          "topic": "Inference",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 2,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 54,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 9,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 55,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 56,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 57,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "opening",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 58,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 59,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 60,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0007",
+      "index": 7,
+      "slots": [
+        {
+          "index": 61,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 62,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 8,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 63,
+          "topic": "Deep Learning",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 64,
+          "topic": "MLOps",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 65,
+          "topic": "Fine-Tuning",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 66,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 67,
+          "topic": "LLMOps",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 8,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 68,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 69,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 70,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0008",
+      "index": 8,
+      "slots": [
+        {
+          "index": 71,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 72,
+          "topic": "Deep Learning",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 73,
+          "topic": "MLOps",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 74,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 8,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 75,
+          "topic": "Python",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 76,
+          "topic": "Evaluation",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 3,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 77,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 78,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 79,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 80,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0009",
+      "index": 9,
+      "slots": [
+        {
+          "index": 81,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 82,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 6,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 83,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 84,
+          "topic": "Python",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 85,
+          "topic": "Vector Databases",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 86,
+          "topic": "Inference",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 87,
+          "topic": "Behavioral",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 88,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 89,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 90,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 2,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0010",
+      "index": 10,
+      "slots": [
+        {
+          "index": 91,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 92,
+          "topic": "Deep Learning",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 93,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 94,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 95,
+          "topic": "Behavioral",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 96,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 97,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 98,
+          "topic": "Inference",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 8,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 99,
+          "topic": "AI Agents",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 2,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 100,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0011",
+      "index": 11,
+      "slots": [
+        {
+          "index": 101,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 102,
+          "topic": "Behavioral",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 9,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 103,
+          "topic": "Fine-Tuning",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 104,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 105,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 106,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 107,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 108,
+          "topic": "AI Agents",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 109,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 110,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0012",
+      "index": 12,
+      "slots": [
+        {
+          "index": 111,
+          "topic": "MLOps",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 112,
+          "topic": "Vector Databases",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 113,
+          "topic": "Fine-Tuning",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 114,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 115,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 116,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 117,
+          "topic": "Deep Learning",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 118,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 119,
+          "topic": "Inference",
+          "level": "senior",
+          "question_type": "behavioral",
+          "difficulty": 9,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 120,
+          "topic": "Behavioral",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0013",
+      "index": 13,
+      "slots": [
+        {
+          "index": 121,
+          "topic": "Vector Databases",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 122,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 123,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 124,
+          "topic": "Evaluation",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 125,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 126,
+          "topic": "MLOps",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 127,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 128,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 129,
+          "topic": "Vector Databases",
+          "level": "junior",
+          "question_type": "opening",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 130,
+          "topic": "MLOps",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0014",
+      "index": 14,
+      "slots": [
+        {
+          "index": 131,
+          "topic": "Evaluation",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 132,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 133,
+          "topic": "AI Security",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 8,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 134,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 135,
+          "topic": "LLM Fundamentals",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 136,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 8,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 137,
+          "topic": "Deep Learning",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 8,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 138,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 139,
+          "topic": "Deep Learning",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 140,
+          "topic": "Deep Learning",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 3,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0015",
+      "index": 15,
+      "slots": [
+        {
+          "index": 141,
+          "topic": "Fine-Tuning",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 142,
+          "topic": "AI Security",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 2,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 143,
+          "topic": "Vector Databases",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 3,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 144,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 145,
+          "topic": "Deep Learning",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 146,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 147,
+          "topic": "Fine-Tuning",
+          "level": "senior",
+          "question_type": "opening",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 148,
+          "topic": "Behavioral",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 149,
+          "topic": "LLMOps",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 150,
+          "topic": "AI Security",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0016",
+      "index": 16,
+      "slots": [
+        {
+          "index": 151,
+          "topic": "LLM Fundamentals",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 152,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 153,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 154,
+          "topic": "Evaluation",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 2,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 155,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 156,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 157,
+          "topic": "RAG",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 158,
+          "topic": "Deep Learning",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 159,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 160,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0017",
+      "index": 17,
+      "slots": [
+        {
+          "index": 161,
+          "topic": "LLMOps",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 162,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "opening",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 163,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 164,
+          "topic": "Evaluation",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 165,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 166,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 167,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 168,
+          "topic": "AI Security",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 169,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 9,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 170,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0018",
+      "index": 18,
+      "slots": [
+        {
+          "index": 171,
+          "topic": "RAG",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 172,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 173,
+          "topic": "Python",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 174,
+          "topic": "Machine Learning",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 175,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 176,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 177,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 178,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 179,
+          "topic": "AI Security",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 180,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0019",
+      "index": 19,
+      "slots": [
+        {
+          "index": 181,
+          "topic": "MLOps",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 182,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 183,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 184,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 185,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 186,
+          "topic": "MLOps",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 187,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 188,
+          "topic": "RAG",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 189,
+          "topic": "MLOps",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 190,
+          "topic": "LLMOps",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0020",
+      "index": 20,
+      "slots": [
+        {
+          "index": 191,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 192,
+          "topic": "Evaluation",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 193,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "behavioral",
+          "difficulty": 9,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 194,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 195,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 196,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 197,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 5,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 198,
+          "topic": "Python",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 9,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 199,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 200,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0021",
+      "index": 21,
+      "slots": [
+        {
+          "index": 201,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 202,
+          "topic": "Inference",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 203,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 204,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 2,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 205,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 206,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 207,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 208,
+          "topic": "LLMOps",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 209,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 210,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0022",
+      "index": 22,
+      "slots": [
+        {
+          "index": 211,
+          "topic": "Deep Learning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 212,
+          "topic": "RAG",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 2,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 213,
+          "topic": "Evaluation",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 9,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 214,
+          "topic": "Deep Learning",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 8,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 215,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 216,
+          "topic": "AI Security",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 3,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 217,
+          "topic": "LLM Fundamentals",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 218,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 219,
+          "topic": "LLMOps",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 220,
+          "topic": "Evaluation",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0023",
+      "index": 23,
+      "slots": [
+        {
+          "index": 221,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "opening",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 222,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 223,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 224,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 225,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 226,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 227,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 228,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 229,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 230,
+          "topic": "Fine-Tuning",
+          "level": "junior",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0024",
+      "index": 24,
+      "slots": [
+        {
+          "index": 231,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 232,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 233,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 234,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 6,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 235,
+          "topic": "AI Agents",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 236,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 237,
+          "topic": "Evaluation",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 238,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 239,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 240,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0025",
+      "index": 25,
+      "slots": [
+        {
+          "index": 241,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 242,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 3,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 243,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 8,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 244,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 245,
+          "topic": "AI Security",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 246,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 3,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 247,
+          "topic": "LLMOps",
+          "level": "junior",
+          "question_type": "opening",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 248,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "opening",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 249,
+          "topic": "MLOps",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 250,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0026",
+      "index": 26,
+      "slots": [
+        {
+          "index": 251,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 252,
+          "topic": "Vector Databases",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 253,
+          "topic": "Deep Learning",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 254,
+          "topic": "AI Agents",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 9,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 255,
+          "topic": "Python",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 256,
+          "topic": "Deep Learning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 257,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 258,
+          "topic": "Python",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 259,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 260,
+          "topic": "System Design",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 3,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0027",
+      "index": 27,
+      "slots": [
+        {
+          "index": 261,
+          "topic": "MLOps",
+          "level": "senior",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 262,
+          "topic": "AI Agents",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 2,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 263,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "behavioral",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 264,
+          "topic": "Inference",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 265,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 266,
+          "topic": "Vector Databases",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 3,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 267,
+          "topic": "Behavioral",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 268,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 269,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 270,
+          "topic": "Fine-Tuning",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0028",
+      "index": 28,
+      "slots": [
+        {
+          "index": 271,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 272,
+          "topic": "Inference",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        },
+        {
+          "index": 273,
+          "topic": "Behavioral",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 274,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 4,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 275,
+          "topic": "Vector Databases",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 276,
+          "topic": "LLM Fundamentals",
+          "level": "junior",
+          "question_type": "troubleshooting",
+          "difficulty": 4,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 277,
+          "topic": "Inference",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 3,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 278,
+          "topic": "Vector Databases",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 279,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 7,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 280,
+          "topic": "Machine Learning",
+          "level": "mid",
+          "question_type": "conceptual",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0029",
+      "index": 29,
+      "slots": [
+        {
+          "index": 281,
+          "topic": "RAG",
+          "level": "senior",
+          "question_type": "system_design",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 282,
+          "topic": "Machine Learning",
+          "level": "senior",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 283,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 284,
+          "topic": "Behavioral",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 5,
+          "candidate_quality": "excellent",
+          "include_final_summary": true
+        },
+        {
+          "index": 285,
+          "topic": "LLM Fundamentals",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 8,
+          "candidate_quality": "good",
+          "include_final_summary": true
+        },
+        {
+          "index": 286,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": false
+        },
+        {
+          "index": 287,
+          "topic": "System Design",
+          "level": "mid",
+          "question_type": "practical",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 288,
+          "topic": "AI Security",
+          "level": "junior",
+          "question_type": "practical",
+          "difficulty": 5,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 289,
+          "topic": "Machine Learning",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 5,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 290,
+          "topic": "Behavioral",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 2,
+          "candidate_quality": "weak",
+          "include_final_summary": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "chunk_0030",
+      "index": 30,
+      "slots": [
+        {
+          "index": 291,
+          "topic": "Fine-Tuning",
+          "level": "senior",
+          "question_type": "practical",
+          "difficulty": 7,
+          "candidate_quality": "good",
+          "include_final_summary": false
+        },
+        {
+          "index": 292,
+          "topic": "Machine Learning",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 293,
+          "topic": "System Design",
+          "level": "senior",
+          "question_type": "multi_turn",
+          "difficulty": 8,
+          "candidate_quality": "partial",
+          "include_final_summary": true
+        },
+        {
+          "index": 294,
+          "topic": "Machine Learning",
+          "level": "junior",
+          "question_type": "system_design",
+          "difficulty": 3,
+          "candidate_quality": "partial",
+          "include_final_summary": false
+        },
+        {
+          "index": 295,
+          "topic": "RAG",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 3,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 296,
+          "topic": "AI Agents",
+          "level": "mid",
+          "question_type": "system_design",
+          "difficulty": 4,
+          "candidate_quality": "excellent",
+          "include_final_summary": false
+        },
+        {
+          "index": 297,
+          "topic": "RAG",
+          "level": "mid",
+          "question_type": "troubleshooting",
+          "difficulty": 6,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        },
+        {
+          "index": 298,
+          "topic": "LLM Fundamentals",
+          "level": "mid",
+          "question_type": "multi_turn",
+          "difficulty": 4,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 299,
+          "topic": "AI Security",
+          "level": "junior",
+          "question_type": "multi_turn",
+          "difficulty": 5,
+          "candidate_quality": "strong",
+          "include_final_summary": true
+        },
+        {
+          "index": 300,
+          "topic": "Behavioral",
+          "level": "junior",
+          "question_type": "behavioral",
+          "difficulty": 5,
+          "candidate_quality": "weak",
+          "include_final_summary": true
+        }
+      ]
+    }
+  ]
+}

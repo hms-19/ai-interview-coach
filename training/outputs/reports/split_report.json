@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-07T06:57:44.293162+00:00",
+  "seed": 42,
+  "totals": {
+    "train": 93,
+    "validation": 11,
+    "test": 13
+  },
+  "leaks": [],
+  "distributions": {
+    "train": {
+      "topic": {
+        "AI Agents": 10,
+        "AI Security": 1,
+        "Behavioral": 7,
+        "Deep Learning": 5,
+        "Evaluation": 8,
+        "Fine-Tuning": 5,
+        "Inference": 7,
+        "LLM Fundamentals": 4,
+        "LLMOps": 6,
+        "MLOps": 1,
+        "Machine Learning": 6,
+        "Python": 4,
+        "RAG": 10,
+        "System Design": 10,
+        "Vector Databases": 9
+      },
+      "level": {
+        "junior": 23,
+        "mid": 34,
+        "senior": 36
+      },
+      "question_type": {
+        "behavioral": 5,
+        "conceptual": 25,
+        "multi_turn": 9,
+        "opening": 3,
+        "practical": 20,
+        "system_design": 10,
+        "troubleshooting": 21
+      },
+      "candidate_quality": {
+        "excellent": 13,
+        "good": 20,
+        "partial": 22,
+        "strong": 24,
+        "weak": 14
+      }
+    },
+    "validation": {
+      "topic": {
+        "AI Agents": 1,
+        "Behavioral": 1,
+        "Evaluation": 2,
+        "Fine-Tuning": 1,
+        "LLMOps": 1,
+        "Python": 1,
+        "RAG": 2,
+        "System Design": 1,
+        "Vector Databases": 1
+      },
+      "level": {
+        "junior": 4,
+        "mid": 5,
+        "senior": 2
+      },
+      "question_type": {
+        "behavioral": 1,
+        "conceptual": 3,
+        "multi_turn": 2,
+        "practical": 1,
+        "system_design": 1,
+        "troubleshooting": 3
+      },
+      "candidate_quality": {
+        "excellent": 3,
+        "good": 1,
+        "partial": 2,
+        "strong": 4,
+        "weak": 1
+      }
+    },
+    "test": {
+      "topic": {
+        "AI Agents": 1,
+        "Behavioral": 1,
+        "Fine-Tuning": 2,
+        "Inference": 1,
+        "LLM Fundamentals": 2,
+        "MLOps": 2,
+        "Machine Learning": 1,
+        "Python": 2,
+        "System Design": 1
+      },
+      "level": {
+        "junior": 4,
+        "mid": 4,
+        "senior": 5
+      },
+      "question_type": {
+        "conceptual": 2,
+        "multi_turn": 3,
+        "opening": 1,
+        "practical": 6,
+        "troubleshooting": 1
+      },
+      "candidate_quality": {
+        "excellent": 3,
+        "good": 4,
+        "partial": 4,
+        "strong": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+model_name: "Qwen/Qwen2.5-3B-Instruct"
+
+max_seq_length: 2048
+load_in_4bit: true
+
+lora_r: 16
+lora_alpha: 16
+lora_dropout: 0.0
+
+learning_rate: 0.0002
+num_train_epochs: 3
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+
+output_dir: "./adapters/interview-coach"

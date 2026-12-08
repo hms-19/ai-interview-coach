@@ -1,0 +1,7 @@
+lora_parameters:
+  rank: 16
+  dropout: 0.05
+  scale: 16.0
+optimizer_config:
+  adamw:
+    weight_decay: 0.01
